@@ -80,6 +80,7 @@ set PKGS_NET '
     freerdp
     inetutils
     iwd
+    littlesnitch-bin
     net-tools
     nmap
     ntp
