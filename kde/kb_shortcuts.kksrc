@@ -94,6 +94,12 @@ Zoom=
 ZoomIn=Ctrl++; Ctrl+=
 ZoomOut=Ctrl+-
 
+[claude-desktop][Global Shortcuts]
+4D138871C032F25A244D566194234A57-Ctrl+Alt+Space=
+
+[com.anthropic.Claude][Global Shortcuts]
+4D138871C032F25A244D566194234A57-Ctrl+Alt+Space=
+
 [kaccess][Global Shortcuts]
 Toggle Screen Reader On and Off=
 
@@ -204,6 +210,7 @@ Switch to Screen Below=
 Switch to Screen to the Left=
 Switch to Screen to the Right=
 Toggle Night Color=
+Toggle Show Compositing=
 Toggle Window Raise/Lower=
 ToggleCurrentThumbnail=
 Walk Through Desktop List=Meta+Ctrl+Tab
@@ -211,7 +218,7 @@ Walk Through Desktop List (Reverse)=
 Walk Through Desktops=
 Walk Through Desktops (Reverse)=
 Walk Through Windows=Alt+Tab
-Walk Through Windows (Reverse)=Alt+Shift+Backtab
+Walk Through Windows (Reverse)=Alt+Shift+Tab
 Walk Through Windows Alternative=
 Walk Through Windows Alternative (Reverse)=
 Walk Through Windows of Current Application=Alt+`
@@ -309,16 +316,16 @@ view_zoom_out=Meta+-
 [mediacontrol][Global Shortcuts]
 mediavolumedown=
 mediavolumeup=
-nextmedia=Media Next
+nextmedia=Media Next; Meta+F10
 pausemedia=Media Pause
 playmedia=
-playpausemedia=Media Play
-previousmedia=Media Previous
+playpausemedia=Media Play; Meta+F11
+previousmedia=Media Previous; Meta+F9
 seekbackwardmedia=Media Rewind
-seekbackwardmedialong=
+seekbackwardmedialong=Meta+Ctrl+F9
 seekforwardmedia=Media Fast Forward
-seekforwardmedialong=
-stopmedia=Media Stop
+seekforwardmedialong=Meta+Ctrl+F10
+stopmedia=Media Stop; Meta+F12
 
 [org.chromium.Chromium][Global Shortcuts]
 4D138871C032F25A244D566194234A57-Ctrl+Alt+Space=
@@ -327,7 +334,7 @@ stopmedia=Media Stop
 _launch=Meta+E
 
 [org.kde.kcalc.desktop][Global Shortcuts]
-_launch=Calculator
+_launch=Calculator; Meta+C
 
 [org.kde.konsole.desktop][Global Shortcuts]
 NewTab=
@@ -336,7 +343,7 @@ _launch=
 
 [org.kde.krunner.desktop][Global Shortcuts]
 RunClipboard=
-_launch=Alt+Space; Search
+_launch=Alt+Space; Meta+R; Search
 
 [org.kde.kscreen.desktop][Global Shortcuts]
 ShowOSD=Display; Meta+P
@@ -351,12 +358,15 @@ processes=
 [org.kde.plasma.emojier.desktop][Global Shortcuts]
 _launch=Meta+.; Meta+Ctrl+Alt+Shift+Space
 
+[org.kde.screenreader.desktop][Global Shortcuts]
+toggleScreenReader=
+
 [org.kde.spectacle.desktop][Global Shortcuts]
 ActiveWindowScreenShot=Meta+Print
 CurrentMonitorScreenShot=
 FullScreenScreenShot=Shift+Print
 OpenWithoutScreenshot=
-RecordRegion=Meta+R; Meta+Shift+R
+RecordRegion=Meta+Shift+R
 RecordScreen=Meta+Alt+R
 RecordWindow=
 RectangularRegionScreenShot=Meta+Shift+Print
@@ -386,6 +396,8 @@ powerProfile=Battery; Meta+B
 [plasmashell][Global Shortcuts]
 Slideshow Wallpaper Next Image=
 activate application launcher=Meta
+activate next task manager entry=Meta+Ctrl+PgDown
+activate previous task manager entry=Meta+Ctrl+PgUp
 activate task manager entry 1=Meta+1
 activate task manager entry 10=
 activate task manager entry 2=Meta+2
@@ -401,12 +413,14 @@ activate widget 29=
 activate widget 3=Alt+F1
 clear history=
 clear-history=
-clipboard_action=Meta+Ctrl+X
+clipboard_action=
 cycle-panels=Meta+Alt+P
 cycleNextAction=
 cyclePrevAction=
 edit_clipboard=
 manage activities=Meta+Q
+move active task to left=Meta+Ctrl+Shift+PgUp
+move active task to right=Meta+Ctrl+Shift+PgDown
 next activity=Meta+A
 previous activity=Meta+Shift+A
 repeat_action=
@@ -437,4 +451,4 @@ Toggle stylus mode=Meta+Ctrl+S
 Toggle touch tool=
 
 [yakuake][Global Shortcuts]
-toggle-window-state=Ctrl+F12
+toggle-window-state=
